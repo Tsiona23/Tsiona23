@@ -10,7 +10,7 @@
 
 <div align="center">
 
-### 💜Full-Stack Developer 
+###  Full-Stack Developer 
 
 </div>
 
@@ -54,7 +54,7 @@ const Tsion = {
 
 ---
 
-# 💜 My Digital Toolkit
+#   My Digital Toolkit
 
 
 ##  Frontend
@@ -110,8 +110,9 @@ const Tsion = {
 |  Project |  Description |
 |---|---|
 |   interviewhub | a modern and responsive interview preparation platform |
-|   Zi Express | Delivery booking and management platform |
 |   Examify | Full-stack online examination system |
+|   ReviewLens | Full-stack ai integrated app review analyzer |
+|   Zi Express | Delivery booking and management platform |
 |   Notes App | Kotlin Android application with Firebase integration |
 |   Portfolio | Personal developer portfolio showcasing my journey |
 
