@@ -67,7 +67,6 @@ const tsion = {
 
 | Project                                              | Description                               |
 | :--------------------------------------------------- | :---------------------------------------- |
-| [**DocSpace**](https://github.com/Tsiona23/DocSpace) | Document creation and management platform |
 | [**DevPocket**](https://dev-pocket-pi.vercel.app/)   | A little toolbox for developers           |
 | **EXMIFY**                                           | Full-stack online examination platform    |
 | **InterviewHub**                                     | Interview preparation platform            |
