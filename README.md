@@ -86,13 +86,7 @@ I love building useful software, designing thoughtful interfaces, and exploring 
 
 \<table> \<tr> \<td width="50%" valign="top">
 
-\<h3>📄 DocSpace\</h3>
 
-A document creation and management platform with a rich editing experience.
-
-\<sub>Next.js · Express · PostgreSQL · Prisma\</sub>
-
-\</td> \<td width="50%" valign="top">
 
 \<h3>🧰 DevPocket\</h3>
 
