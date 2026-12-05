@@ -16,26 +16,6 @@ Hi, I'm **Tsion Hailekiros**, an Information Technology student and Full-Stack D
 
 I love creating useful software, exploring beautiful interfaces, and learning how things work behind the scenes.
 
-```javascript
-const tsion = {
-  role: "Full-Stack Developer",
-
-  passion: [
-    "Software Engineering",
-    "UI/UX Design",
-    "Problem Solving"
-  ],
-
-  learning: [
-    "Backend Engineering",
-    "System Design",
-    "Cloud Computing",
-    "AI Applications"
-  ],
-
-  goal: "Build things that make a difference ♡"
-};
-```
 
 ### 🌸 My Tech Stack
 
@@ -69,7 +49,6 @@ const tsion = {
 
 | Project | Description |
 |:--|:--|
-| [**DocSpace**](https://github.com/Tsiona23/DocSpace) | Document creation and management platform |
 | [**DevPocket**](https://dev-pocket-pi.vercel.app/) | A little toolbox for developers |
 | **EXMIFY** | Full-stack online examination platform |
 | **InterviewHub** | Interview preparation platform |
@@ -108,7 +87,6 @@ const tsion = {
 
 <br/><br/>
 
-*Made with curiosity, coffee & a little bit of pink ♡*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0%3AD9829B%2C100%3AFFF0F3&section=footer" width="100%" alt="Pink footer banner" />
 
