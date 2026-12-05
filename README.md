@@ -1,175 +1,197 @@
+&#x20;\<div align="center">
 
- <div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=190&color=0\:FFF5F6,50\:F3C1CC,100\:D88FA3&text=Tsion%20Hailekiros&fontSize=48&fontColor=98566A&animation=fadeIn&fontAlignY=40](https://capsule-render.vercel.app/api?type=waving\&height=190\&color=0\:FFF5F6,50\:F3C1CC,100\:D88FA3\&text=Tsion%20Hailekiros\&fontSize=48\&fontColor=98566A\&animation=fadeIn\&fontAlignY=40)" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:151221,50:3B245F,100:C084FC&text=Tsion%20Hailekiros&fontSize=55&fontColor=F9A8D4&animation=fadeIn"/>
+### Full-Stack Developer ♡
 
-<br/>
- 
-</div>
+*Creating with curiosity, building with purpose.*
 
 
-<div align="center">
+\
 
-###  Full-Stack Developer 
 
-</div>
-
+\</div>
 
 ---
 
-#  About Me
+### ♡ A little about me
 
-```javascript
-const Tsion = {
+Hi, I'm **Tsion Hailekiros**, an Information Technology student and Full-Stack Developer who enjoys turning ideas into real-world applications.
 
-    name: "Tsion Hailekiros",
+I love building useful software, designing thoughtful interfaces, and exploring the engineering behind great products.
 
-    role: "Full-Stack Developer",
+\<table> \<tr> \<td width="36%" align="center" valign="middle">
 
-    education: "Information Technology Student",
+\<img src="./assets/girl-coding-avatar.png" width="100%" alt="Girl coding illustration"/>
 
-    passion: [
-        "Web Development",
-        "UI/UX Design",
-        "Software Engineering",
-        "Problem Solving"
-    ],
+\</td> \<td width="64%" valign="middle">
 
-    currentlyExploring: [
-        "Backend Engineering",
-        "System Design",
-        "Cloud Computing",
-        "AI Applications"
-    ],
+**a little introduction ♡**
 
-    mission:
-        "Create technology that makes people's lives better"
-};
+```text
+╭────────────────────────────╮
+│  $ whoami                  │
+│                            │
+│  tsion                     │
+│  full-stack developer      │
+│                            │
+│  $ interests               │
+│    ↳ software engineering  │
+│    ↳ creative problem      │
+│      solving               │
+│    ↳ backend & system      │
+│      design                │
+│    ↳ AI & cloud            │
+│                            │
+│  $ status                  │
+│    always learning ♡       │
+╰────────────────────────────╯
 ```
 
-- I love transforming ideas into real-world applications.
+\</td> \</tr> \</table>
 
-- Currently improving my full-stack and backend engineering skills.
+### 🌸 My Tech Stack
 
+**Frontend Development**
 
----
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,vite](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,vite)"/> \</p>
 
-#   My Digital Toolkit
+**Backend Development & APIs**
 
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,php,prisma](https://skillicons.dev/icons?i=nodejs,express,php,prisma)"/> \</p>
 
-##  Frontend
+\<p> \<img src="[https://img.shields.io/badge/REST%20APIs-D98FA4?style=flat-square](https://img.shields.io/badge/REST%20APIs-D98FA4?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Socket.IO-E9B7C5?style=flat-square&logo=socket.io&logoColor=703D50](https://img.shields.io/badge/Socket.IO-E9B7C5?style=flat-square\&logo=socket.io\&logoColor=703D50)"/> \<img src="[https://img.shields.io/badge/NodeMailer-C77B91?style=flat-square](https://img.shields.io/badge/NodeMailer-C77B91?style=flat-square)"/> \</p>
 
-<p align="center">
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,tailwind,vite"/>
+\<p> \<img src="[https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin](https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin)"/> \</p>
 
-</p>
+**Databases & Storage**
 
+\<p> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase)"/> \</p>
 
-##  Backend
+\<p> \<img src="[https://img.shields.io/badge/Neon-DBB0BD?style=flat-square&logo=neon&logoColor=333333](https://img.shields.io/badge/Neon-DBB0BD?style=flat-square\&logo=neon\&logoColor=333333)"/> \<img src="[https://img.shields.io/badge/MongoDB%20Atlas-C77B91?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB%20Atlas-C77B91?style=flat-square\&logo=mongodb\&logoColor=white)"/> \</p>
 
-<p align="center">
+**Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php"/>
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker,linux,ubuntu,vercel,postman](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker,linux,ubuntu,vercel,postman)"/> \</p>
 
-</p>
-
-
-##  Databases & Cloud
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase"/>
-
-</p>
-
-
-## 💻 Programming Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin"/>
-
-</p>
-
-
-## 🛠 Tools
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,vercel,render"/>
-
-</p>
-
+\<p> \<img src="[https://img.shields.io/badge/Render-D98FA4?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Render-D98FA4?style=flat-square\&logo=render\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/WSL2-E9B7C5?style=flat-square&logo=linux&logoColor=703D50](https://img.shields.io/badge/WSL2-E9B7C5?style=flat-square\&logo=linux\&logoColor=703D50)"/> \<img src="[https://img.shields.io/badge/pnpm-C77B91?style=flat-square&logo=pnpm&logoColor=white](https://img.shields.io/badge/pnpm-C77B91?style=flat-square\&logo=pnpm\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Brevo-D98FA4?style=flat-square&logo=brevo&logoColor=white](https://img.shields.io/badge/Brevo-D98FA4?style=flat-square\&logo=brevo\&logoColor=white)"/> \</p>
 
 ---
 
-#  Crafted Creations
+### 🎀 Things I've Built
 
+*Little ideas, real implementations, and plenty of learning along the way.*
 
-|  Project |  Description |
-|---|---|
-|   interviewhub | a modern and responsive interview preparation platform |
-|   Examify | Full-stack online examination system |
-|   ReviewLens | Full-stack ai integrated app review analyzer |
-|   Zi Express | Delivery booking and management platform |
-|   Notes App | Kotlin Android application with Firebase integration |
-|   Portfolio | Personal developer portfolio showcasing my journey |
+\<table> \<tr> \<td width="50%" valign="top">
 
+\<h3>📄 DocSpace\</h3>
+
+A document creation and management platform with a rich editing experience.
+
+\<sub>Next.js · Express · PostgreSQL · Prisma\</sub>
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>🧰 DevPocket\</h3>
+
+A lightweight collection of useful developer tools in one workspace.
+
+\<sub>React · Vite · Frontend tools\</sub>
+
+\<br/>
+
+\<a href="[https://dev-pocket-pi.vercel.app/](https://dev-pocket-pi.vercel.app/)">↗ Explore project\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>✏️ EXMIFY\</h3>
+
+A full-stack online examination and assessment platform.
+
+\<sub>React · Node.js · Express · MongoDB\</sub>
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>💬 InterviewHub\</h3>
+
+A modern platform designed to make interview preparation easier.
+
+\<sub>Web Development\</sub>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>✦ ReviewLens\</h3>
+
+An AI-integrated application review analysis platform.
+
+\<sub>AI · Web Development\</sub>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>🚚 Zi Express\</h3>
+
+A delivery booking and management platform.
+
+\<sub>Full-Stack Development\</sub>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>📱 Notes App\</h3>
+
+An Android notes application with Firebase integration.
+
+\<sub>Kotlin · Android · Firebase\</sub>
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>♡ More to come\</h3>
+
+Always experimenting, learning, and building new things.
+
+\<sub>Work in progress...\</sub>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-#  Growing My Skills
+### 🌷 Currently Exploring
 
-
-Currently exploring:
-
-
-- Backend architecture  
-- REST API development  
-- System design fundamentals  
-- Cloud deployment  
-- Modern UI/UX patterns  
-- AI-powered applications  
-
+- Backend engineering & system architecture
+- Cloud computing and DevOps
+- Docker and Linux
+- Artificial Intelligence
+- Scalable software systems
+- Testing and software quality
 
 ---
 
+### 💌 Let's Connect
 
-# 💌 Let's Connect
+\<div align="center">
 
+\<a href="[https://github.com/Tsiona23](https://github.com/Tsiona23)"> \<img src="[https://img.shields.io/badge/GitHub-C77B91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-C77B91?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/tsion-haile](https://www.linkedin.com/in/tsion-haile)"> \<img src="[https://img.shields.io/badge/LinkedIn-D99BAE?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-D99BAE?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://portfolio-ten-alpha-1p33m5prk6.vercel.app/](https://portfolio-ten-alpha-1p33m5prk6.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-E8B5C2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-E8B5C2?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a> \<a href="mailto\:tsionawithaile\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D88FA3?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D88FA3?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-<div align="center">
+\<br/>\<br/>
 
+*Somewhere between ideas and implementation ♡*
 
-<a href="https://github.com/Tsiona23">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=100&color=0\:D88FA3,100\:FFF5F6&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=100\&color=0\:D88FA3,100\:FFF5F6\&section=footer)" width="100%"/>
 
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-C084FC?style=for-the-badge&logo=github&logoColor=white"/>
+\</div>
 
-</a>
-
-
-<a href="https://www.linkedin.com/in/tsion-haile">
-
-<img src="https://img.shields.io/badge/LinkedIn-Connect-F9A8D4?style=for-the-badge&logo=linkedin&logoColor=white"/>
-
-</a>
-
-
-<a href="https://portfolio-ten-alpha-1p33m5prk6.vercel.app/">
-
-<img src="https://img.shields.io/badge/Portfolio-Explore-FECDD3?style=for-the-badge&logo=vercel&logoColor=black"/>
-
-</a>
-
-
-<a href="mailto:tsionawithaile@gmail.com">
-
-<img src="https://img.shields.io/badge/Email-Contact-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/>
-
-</a>
-
- 
-</div>
 
 
