@@ -58,7 +58,7 @@ I love creating useful software, exploring beautiful interfaces, and learning ho
 
 ---
 
-### 🌷 Currently Learning
+###  Currently Learning
 
 - Backend engineering & API design
 - System design and software architecture
