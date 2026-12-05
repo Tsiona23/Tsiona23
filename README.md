@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0%3AFFF0F3%2C50%3AF4B6C2%2C100%3AD9829B&text=Tsion%20Hailekiros&fontSize=48&fontColor=9B4B64&animation=fadeIn&fontAlignY=40" width="100%" alt="Tsion Hailekiros banner" />
 
-### Full-Stack Developer 🌷
+### Full-Stack Developer 
 
 *Building little ideas into meaningful things.*
 
