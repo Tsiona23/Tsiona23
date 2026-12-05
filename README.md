@@ -6,10 +6,6 @@
 
 *Creating with curiosity, building with purpose.*
 
-
-\
-
-
 \</div>
 
 ---
@@ -22,7 +18,7 @@ I love building useful software, designing thoughtful interfaces, and exploring 
 
 \<table> \<tr> \<td width="36%" align="center" valign="middle">
 
-\<img src="./assets/girl-coding-avatar.png" width="100%" alt="Girl coding illustration"/>
+\<img src="PASTE_YOUR_GITHUB_HOSTED_AVATAR_IMAGE_URL_HERE" width="100%" alt="Girl coding illustration"/>
 
 \</td> \<td width="64%" valign="middle">
 
@@ -48,7 +44,9 @@ I love building useful software, designing thoughtful interfaces, and exploring 
 ╰────────────────────────────╯
 ```
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ### 🌸 My Tech Stack
 
@@ -58,25 +56,45 @@ I love building useful software, designing thoughtful interfaces, and exploring 
 
 **Backend Development & APIs**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,php,prisma](https://skillicons.dev/icons?i=nodejs,express,php,prisma)"/> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,php,prisma](https://skillicons.dev/icons?i=nodejs,express,php,prisma)"/>
+\</p>
 
-\<p> \<img src="[https://img.shields.io/badge/REST%20APIs-D98FA4?style=flat-square](https://img.shields.io/badge/REST%20APIs-D98FA4?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Socket.IO-E9B7C5?style=flat-square&logo=socket.io&logoColor=703D50](https://img.shields.io/badge/Socket.IO-E9B7C5?style=flat-square\&logo=socket.io\&logoColor=703D50)"/> \<img src="[https://img.shields.io/badge/NodeMailer-C77B91?style=flat-square](https://img.shields.io/badge/NodeMailer-C77B91?style=flat-square)"/> \</p>
+\<p>
+\<img src="[https://img.shields.io/badge/REST%20APIs-D98FA4?style=flat-square](https://img.shields.io/badge/REST%20APIs-D98FA4?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Socket.IO-E9B7C5?style=flat-square&logo=socket.io&logoColor=703D50](https://img.shields.io/badge/Socket.IO-E9B7C5?style=flat-square\&logo=socket.io\&logoColor=703D50)"/>
+\<img src="[https://img.shields.io/badge/NodeMailer-C77B91?style=flat-square](https://img.shields.io/badge/NodeMailer-C77B91?style=flat-square)"/>
+\</p>
 
 **Programming Languages**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin](https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin)"/> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin](https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin)"/>
+\</p>
 
 **Databases & Storage**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase)"/> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase)"/>
+\</p>
 
-\<p> \<img src="[https://img.shields.io/badge/Neon-DBB0BD?style=flat-square&logo=neon&logoColor=333333](https://img.shields.io/badge/Neon-DBB0BD?style=flat-square\&logo=neon\&logoColor=333333)"/> \<img src="[https://img.shields.io/badge/MongoDB%20Atlas-C77B91?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB%20Atlas-C77B91?style=flat-square\&logo=mongodb\&logoColor=white)"/> \</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Neon-DBB0BD?style=flat-square&logo=neon&logoColor=333333](https://img.shields.io/badge/Neon-DBB0BD?style=flat-square\&logo=neon\&logoColor=333333)"/>
+\<img src="[https://img.shields.io/badge/MongoDB%20Atlas-C77B91?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB%20Atlas-C77B91?style=flat-square\&logo=mongodb\&logoColor=white)"/>
+\</p>
 
 **Tools & Platforms**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker,linux,ubuntu,vercel,postman](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker,linux,ubuntu,vercel,postman)"/> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker,linux,ubuntu,vercel,postman](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker,linux,ubuntu,vercel,postman)"/>
+\</p>
 
-\<p> \<img src="[https://img.shields.io/badge/Render-D98FA4?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Render-D98FA4?style=flat-square\&logo=render\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/WSL2-E9B7C5?style=flat-square&logo=linux&logoColor=703D50](https://img.shields.io/badge/WSL2-E9B7C5?style=flat-square\&logo=linux\&logoColor=703D50)"/> \<img src="[https://img.shields.io/badge/pnpm-C77B91?style=flat-square&logo=pnpm&logoColor=white](https://img.shields.io/badge/pnpm-C77B91?style=flat-square\&logo=pnpm\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Brevo-D98FA4?style=flat-square&logo=brevo&logoColor=white](https://img.shields.io/badge/Brevo-D98FA4?style=flat-square\&logo=brevo\&logoColor=white)"/> \</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Render-D98FA4?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Render-D98FA4?style=flat-square\&logo=render\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/WSL2-E9B7C5?style=flat-square&logo=linux&logoColor=703D50](https://img.shields.io/badge/WSL2-E9B7C5?style=flat-square\&logo=linux\&logoColor=703D50)"/>
+\<img src="[https://img.shields.io/badge/pnpm-C77B91?style=flat-square&logo=pnpm&logoColor=white](https://img.shields.io/badge/pnpm-C77B91?style=flat-square\&logo=pnpm\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Brevo-D98FA4?style=flat-square&logo=brevo&logoColor=white](https://img.shields.io/badge/Brevo-D98FA4?style=flat-square\&logo=brevo\&logoColor=white)"/>
+\</p>
 
 ---
 
@@ -86,7 +104,15 @@ I love building useful software, designing thoughtful interfaces, and exploring 
 
 \<table> \<tr> \<td width="50%" valign="top">
 
+\<h3>📄 DocSpace\</h3>
 
+A document creation and management platform with a rich editing experience.
+
+\<sub>Next.js · Express · PostgreSQL · Prisma\</sub>
+
+\<a href="[https://github.com/Tsiona23/DocSpace](https://github.com/Tsiona23/DocSpace)">↗ View project\</a>
+
+\</td> \<td width="50%" valign="top">
 
 \<h3>🧰 DevPocket\</h3>
 
@@ -94,14 +120,9 @@ A lightweight collection of useful developer tools in one workspace.
 
 \<sub>React · Vite · Frontend tools\</sub>
 
-\<br/>
-
 \<a href="[https://dev-pocket-pi.vercel.app/](https://dev-pocket-pi.vercel.app/)">↗ Explore project\</a>
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
 \<h3>✏️ EXMIFY\</h3>
 
@@ -109,7 +130,8 @@ A full-stack online examination and assessment platform.
 
 \<sub>React · Node.js · Express · MongoDB\</sub>
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 \<h3>💬 InterviewHub\</h3>
 
@@ -117,10 +139,7 @@ A modern platform designed to make interview preparation easier.
 
 \<sub>Web Development\</sub>
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
 \<h3>✦ ReviewLens\</h3>
 
@@ -128,8 +147,7 @@ An AI-integrated application review analysis platform.
 
 \<sub>AI · Web Development\</sub>
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 \<h3>🚚 Zi Express\</h3>
 
@@ -156,9 +174,7 @@ Always experimenting, learning, and building new things.
 
 \<sub>Work in progress...\</sub>
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 ---
 
@@ -186,6 +202,7 @@ Always experimenting, learning, and building new things.
 \<img src="[https://capsule-render.vercel.app/api?type=waving&height=100&color=0\:D88FA3,100\:FFF5F6&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=100\&color=0\:D88FA3,100\:FFF5F6\&section=footer)" width="100%"/>
 
 \</div>
+
 
 
 
